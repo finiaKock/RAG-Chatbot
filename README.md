@@ -93,8 +93,8 @@ The `pdfs/` and `lancedb/` directories are created or populated locally and are 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
+git clone https://github.com/finiaKock/RAG-Chatbot.git
+cd RAG-Chatbot
 
 # 2. Create and activate a virtual environment
 python -m venv venv
