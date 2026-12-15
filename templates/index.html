@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>RAG‑Chatbot Demo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h1>CAU Chatbot</h1>
+            <p class="description">
+                Hallo, ich bin der Chatbot der Christian-Albrechts-Universität zu Kiel (inoffizielles Studienprojekt). Ich bin dir gern bei Fragen bezüglich der öffentlich zugänglichen Ordnungen, Satzungen, Richtlinien, Leitlinien und Grundsätze der Uni behilflich. Disclaimer: Dieser Chatbot ist kein offizielles Produkt der CAU, er ist von unabhängigen geschrieben und bezieht sich nur auf die öffentlich zugänglichen Dokumente.
+            </p>
+            <div class="chat-history">
+                <h3>Chatverlauf</h3>
+                <div id="history-list"></div>
+            </div>
+        </div>
+
+        <!-- Haupt-Chat-Bereich -->
+        <div class="main-container">
+            <div class="container">
+                <!-- Chat-Fenster -->
+                <div id="chat-window"></div>
+
+                <!-- Eingabe für Fragen und PDF-Upload -->
+                <form id="chat-form" autocomplete="off">
+                    <div class="input-container">
+                        <!-- Upload-Button -->
+                        <form id="upload-form" class="upload-form-inline">
+                            <input type="file" id="file-input" name="file" accept=".pdf" style="display: none;" />
+                            <button type="button" class="upload-button">+</button>
+                        </form>
+                        <!-- Eingabefeld für Fragen -->
+                        <input type="text"
+                            id="user-input"
+                            placeholder="Stelle deine Frage …"
+                            required />
+                        <!-- Senden Knopf -->
+                        <button type="submit">Senden</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

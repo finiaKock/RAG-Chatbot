@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-chatbot"
+version = "0.1.0"
+description = "RAG-Chatbot mit PDF-Import, LanceDB und Ollama"
+requires-python = ">=3.9"
+
+dependencies = [
+    "PyPDF2",
+    "sentence-transformers",
+    "lancedb",
+    "tqdm",
+    "requests",
+    "python-dotenv",
+    "pandas",
+]
+
+[project.scripts]
+rag-chatbot = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli", "core"]

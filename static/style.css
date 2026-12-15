@@ -1,0 +1,292 @@
+/*Einstellungen, die auf alles zutreffen*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*Design für den Body und alles was darin ist, sofern es keine selbst spezifizierten Designs gibt*/
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    padding: 0;
+    overflow-y: hidden;
+}
+
+
+.app-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    height: 100vh;
+    margin: 0 auto;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    background-color: #2a2b2d;
+    padding: 20px;
+    color: #efe9e9;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #444;
+    overflow-y: auto;
+}
+
+.sidebar h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #efe9e9;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #444;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.sidebar .description {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #b8b8b8;
+    margin-bottom: 20px;
+}
+
+/* Chatverlauf in der Sidebar */
+.chat-history {
+    margin-top: 20px;
+}
+
+.chat-history h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #efe9e9;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+#history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #3a3b3d;
+    color: #efe9e9;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.history-item:hover {
+    background-color: #4a4b4d;
+}
+
+.history-item.active {
+    background-color: #9b0a7d;
+}
+
+.history-item-title {
+    flex-grow: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.history-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.history-action-button {
+    background: none;
+    border: none;
+    color: #efe9e9;
+    cursor: pointer;
+    font-size: 0.8rem;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.history-action-button:hover {
+    opacity: 1;
+}
+
+.new-chat-button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #3a3b3d;
+    color: #efe9e9;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+    text-align: center;
+}
+
+.new-chat-button:hover {
+    background-color: #4a4b4d;
+}
+
+/* Chat-Bereich */
+.main-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /*background: url(cau_logo.png) no-repeat center;*/
+    background-color: #ff93e995;
+    background-size: 400px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Chat-Fenster */
+#chat-window {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 5px;
+    margin-bottom: 20px;
+}
+
+/* Eingabe-Formular mit Upload-Button */
+#chat-form {
+    display: flex;
+    margin-top: auto;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.input-container {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+.upload-form-inline {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.upload-button {
+    background: #9b0a7d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 1.2rem;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upload-button:hover {
+    background: #ea69d0;
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #ece5e5;
+    color: #2a2b2d;
+}
+
+#user-input:focus {
+    border-color: #9b0a7d;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(155, 10, 125, 0.25);
+}
+
+button[type="submit"] {
+    background: #9b0a7d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: #ea69d0;
+}
+
+/* Einzelne Nachrichten */
+.message {
+    margin: 8px 0;
+    display: flex;
+    width: 100%;
+}
+
+.user {
+    justify-content: flex-end;
+}
+
+.bot {
+    justify-content: flex-start;
+}
+
+/*"Blase" in der die Nachrichten angezeigt werden, gesondert für den user und für den Chatbot*/
+.bubble {
+    max-width: 78%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    line-height: 1.4;
+    color: #2a2b2d;
+}
+
+.user .bubble {
+    background: #2a2b2d;
+    color: #efe9e9;
+}
+
+.bot .bubble {
+    background: #9b0a7d;
+    color: #efe9e9;
+}
+
+/* Einstellungen für die Bubble die kommt, wenn das LLM "denkt" */
+.typing-indicator .bubble {
+    display: flex;
+    gap: 4px;
+    background: #9b0a7d;
+    color: #efe9e9;
+}
+
+/* Punkte die in der Bubble drin sind, die sich zeitversetzt bewegen sollen */
+.dot {
+    opacity: 0;
+    animation: dotAnimation 1.4s infinite ease-in-out;
+}
+
+.dot:nth-child(1) { animation-delay: 0s; }
+.dot:nth-child(2) { animation-delay: 0.2s; }
+.dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes dotAnimation {
+    0%, 60%, 100% { opacity: 0; transform: translateY(0); }
+    30% { opacity: 1; transform: translateY(-5px); }
+}
