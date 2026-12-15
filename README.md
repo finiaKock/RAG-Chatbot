@@ -8,11 +8,13 @@ The chatbot retrieves relevant passages from the provided documents and uses a L
 
 ## Project Overview
 
-This project was originally developed as part of a Bachelor's project in Business Information Systems at the University of Kiel, Germany.
+This project was originally developed as part of a Bachelor's project in Business Information Systems at the University of Kiel, Germany. Because of this the documentation in the code and the example questions are in German.
 
 The initial use case was to develop an AI-powered assistant capable of answering questions about university regulations, guidelines, statutes and other official documents. The goal was to reduce the effort required to search through lengthy and sometimes complex documents.
 
 The resulting application is designed to be adaptable to other document collections and use cases.
+
+See [SCREENSHOTS.md](docs/SCREENSHOTS.md) for screenshots of usage in the web interface.
 
 ## Features
 
