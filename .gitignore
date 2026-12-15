@@ -13,6 +13,8 @@ venv/
 
 # Environment variables
 .env
+.env.*
+!.env.example
 
 # Database
 lancedb/
