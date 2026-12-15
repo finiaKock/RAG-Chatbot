@@ -10,16 +10,16 @@ requires-python = ">=3.9"
 
 dependencies = [
     "PyPDF2",
-    "sentence-transformers",
     "lancedb",
     "tqdm",
     "requests",
     "python-dotenv",
-    "pandas",
+    "numpy",
+    "Flask",
 ]
 
 [project.scripts]
 rag-chatbot = "cli:main"
 
 [tool.setuptools]
-py-modules = ["cli", "core"]
+py-modules = ["cli", "core", "app"]
